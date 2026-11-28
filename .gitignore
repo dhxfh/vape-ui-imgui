@@ -1,0 +1,7 @@
+build/
+third_party/
+*.obj
+*.o
+*.a
+*.exe
+imgui.ini
